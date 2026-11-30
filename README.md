@@ -93,6 +93,16 @@ is at [docs.gen0sec.com](https://docs.gen0sec.com).
 - [Lua snippets on flows](./use-cases/axon-flow/): an axon snippet runs on every
   flow the smart firewall evaluated and tags it. Needs Synapse 0.8.10 built
   with the `axon` feature.
+- [Scan detection with a snippet pipeline](./use-cases/axon-scan-detection/):
+  four axon files in one pipeline count in shared dictionaries and tag
+  outgoing port scans and sweeps and an outside /24 that scans together, with
+  a script that runs each scan and a control. Needs Synapse 0.8.10 built with
+  the `axon` feature.
+- [Blocking on a threat score plus evidence](./use-cases/axon-threat-block/): an
+  axon snippet blocks an outside source with a middling threat score once it
+  also trips the IDS, the traffic classifier or a port count, with a script
+  that checks what it blocks and what it leaves. Needs Synapse 0.8.10 built
+  with the `axon` feature and an API key.
 
 ### Being updated
 
